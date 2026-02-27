@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Siswa X TKJ 1</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .profiles-wrapper {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #007bff;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            margin: 0;
+            color: #333;
+            font-size: 22px;
+        }
+
+        .card .detail {
+            color: #666;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .card .label {
+            font-weight: bold;
+            color: #333;
+        }
+
+        .buttons {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            color: white;
+            transition: background 0.3s;
+        }
+
+        .btn-sem1 { background-color: #28a745; }
+        .btn-sem1:hover { background-color: #218838; }
+
+        .btn-sem2 { background-color: #007bff; }
+        .btn-sem2:hover { background-color: #0056b3; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Kelas X TKJ 1</h1>
+        
+        <div class="profiles-wrapper">
+            
+            <!-- Profil Ageng -->
+            <div class="card">
+                <!-- Gambar Placeholder (Ganti src dengan foto asli jika diperlukan) -->
+                <img src="https://ui-avatars.com/api/?name=Ageng+Rahmatulloh&background=0D8ABC&color=fff" alt="Foto Ageng">
+                <h2>Ageng Rahmatulloh</h2>
+                <p class="detail"><span class="label">Sekolah:</span> SMK UNITOMO</p>
+                <p class="detail"><span class="label">Hobi:</span> Sepak Bola & Mancing</p>
+                
+                <div class="buttons">
+                    <a href="ageng_semester1.html" class="btn btn-sem2">Tugas Semester 1</a>
+                   <a href="sasuke stego v2.html" class="btn btn-sem2">Tugas Semester 2</a>
+                </div>
+            </div>
+
+            <!-- Profil Darren -->
+            <div class="card">
+                <!-- Gambar Placeholder -->
+                <img src="https://ui-avatars.com/api/?name=Rafif+Darren&background=FF5722&color=fff" alt="Foto Darren">
+                <h2>Rafif Darren</h2>
+                <p class="detail"><span class="label">Sekolah:</span> SMK UNITOMO</p>
+                <p class="detail"><span class="label">Hobi:</span> Memancing & Game</p>
+                
+                <div class="buttons">
+                     <a href="darren_semester2.html" class="btn btn-sem2">Tugas Semester 1</a>
+                    <a href="sasuke stego v2.html" class="btn btn-sem2">Tugas Semester 2</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
